@@ -1,4 +1,12 @@
-Welcome to the RuView wiki!
+Martin's notes on setting up
 
-Ensure traffic hits the laptop
 
+
+
+* ESP32 -> Seed
+ESP32s send sensing info to seeds
+
+* Laptop <-> Seed
+Seed (how is the sensing server supposed to get data?)
+
+[Ensure traffic reaching sensing server](url)
