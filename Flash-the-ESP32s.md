@@ -1,4 +1,5 @@
 # Flash an ESP32-S3 with 8MB flash (most boards)
+```
 python -m esptool --chip esp32s3 --port COM12 --baud 460800  write-flash --flash-mode dio --flash-size 16MB --flash-freq 80m   0x0 bootloader.bin 0x8000 partition-table.bin   0xf000 ota_data_initial.bin 0x20000 esp32-csi-node.bin
 
 PS D:\Dev\Projects\RuView> cd .\firmware\esp32-csi-node\release_bins\
@@ -33,9 +34,9 @@ Hash of data verified.
 
 Hard resetting via RTS pin...
 PS D:\Dev\Projects\RuView\firmware\esp32-csi-node\release_bins> python -m esptool --chip esp32s3 --port COM12 --baud 460800  write-flash --flash-mode dio --flash-size 16MB --flash-freq 80m   0x0 bootloader.bin 0x8000 partition-table.bin   0xf000 ota_data_initial.bin 0x20000 esp32-csi-node.bin
-
+```
 ----
-
+```
 PS D:\Dev\Projects\RuView\firmware\esp32-csi-node> python .\provision.py --port COM12 --ssid "BigKnife 2.4 G" --target-ip 192.168.1.198 --password xxxxxxxx
 Building NVS configuration:
   WiFi SSID:     BigKnife 2.4 G
@@ -54,13 +55,13 @@ Collecting esp-idf-nvs-partition-gen
 Downloading esp_idf_nvs_partition_gen-0.2.0-py3-none-any.whl (22 kB)
 Installing collected packages: esp-idf-nvs-partition-gen
 Successfully installed esp-idf-nvs-partition-gen-0.2.0
+```
 
-[notice] A new release of pip is available: 25.1.1 -> 26.1.1
-[notice] To update, run: python.exe -m pip install --upgrade pip
-
+```
 2026-05-23T13:28:10.861224Z  INFO sensing_server: Open http://localhost:3000/ui/index.html in your browser
 2026-05-23T13:28:11.015826Z  INFO sensing_server: WebSocket client connected (sensing)
 2026-05-23T15:57:09.734247Z  INFO sensing_server: WebSocket client disconnected (sensing)
 2026-05-23T16:30:17.267650Z  INFO sensing_server: WebSocket client connected (sensing)
 2026-05-23T16:47:31.433690Z  INFO sensing_server: WebSocket client disconnected (sensing)
 2026-05-23T17:00:01.541642Z  INFO sensing_server: WebSocket client connected (sensing)
+```
