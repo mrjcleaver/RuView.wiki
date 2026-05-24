@@ -19,7 +19,6 @@ There is this diagram:
                        └─────────────────┘
 ```
 
-```
 
 Which I'd interpret as follows:
 
