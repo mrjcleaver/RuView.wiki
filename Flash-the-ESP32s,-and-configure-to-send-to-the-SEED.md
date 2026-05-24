@@ -1,4 +1,9 @@
-# Flash an ESP32-S3 with 8MB flash (most boards)
+# Pre-reqs
+* Seed has a Wifi IP address
+
+# Flash an ESP32-S3 
+
+
 ```
 python -m esptool --chip esp32s3 --port COM12 --baud 460800  write-flash --flash-mode dio --flash-size 16MB --flash-freq 80m   0x0 bootloader.bin 0x8000 partition-table.bin   0xf000 ota_data_initial.bin 0x20000 esp32-csi-node.bin
 
