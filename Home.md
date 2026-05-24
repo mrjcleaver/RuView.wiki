@@ -1,6 +1,23 @@
 Martin's notes on setting up
 
-## Understand the Technical Spec
+## Understand the Connections
+```
+┌─────────────────┐    ┌──────────────────┐    ┌────────────────────┐
+│   WiFi Routers  │    │ CSI Wifi Receiver│    │Neural Net Pipeline │      <<< Hardware
+│   (Send Wifi)   │──▶│ ESP32 Module(s)  │──▶ │  Cognitum Seed     │
+└─────────────────┘    └──────────────────┘    └────────────────────┘
+                                                        │
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│   Web Dashboard │◄───│  API Services   │◄───│ Pose Estimation │          <<< Services on computer
+│   (Frontend)    │    │    Module       │    │     Engine      │              Typically in Docker
+└─────────────────┘    └─────────────────┘    └─────────────────┘
+                                │
+                       ┌─────────────────┐
+                       │ Configuration   │
+                       │   Management    │
+                       └─────────────────┘
+```
+
 https://github.com/ruvnet/RuView/blob/be4efecbcd9a8f357df07dcc654f363fc774f8fb/plans/phase1-specification/technical-spec.md (Conceptual Outline)
 
 
