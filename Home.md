@@ -1,5 +1,7 @@
 Martin's notes on setting up
 
+[[Kaltura-derived instructions for basic setup]]
+
 ## Understand the Connections
 [[Connections ESP32 to Laptop to Seed]]
 
