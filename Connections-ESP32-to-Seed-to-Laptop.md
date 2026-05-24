@@ -2,7 +2,7 @@ Based on https://github.com/ruvnet/RuView/blob/be4efecbcd9a8f357df07dcc654f363fc
 
 There is this diagram:
 ```
-```
+
 ┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
 │   WiFi Routers  │    │  CSI Receiver   │    │ Neural Network  │
 │   (Hardware)    │───▶│    Module       │───▶│    Pipeline     │
