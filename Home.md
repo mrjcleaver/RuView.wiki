@@ -1,7 +1,7 @@
 Martin's notes on setting up
 
 * http://localhost:3000/ui/index.html (Local RuView sensing server, running on laptop)
-* Cognitum Seed [https://169.254.42.1:8443/guide#welcome] running 1 app, RuView
+* Cognitum Seed https://169.254.42.1:8443/guide#welcome running 1 app, RuView
 <img width="1658" height="533" alt="image" src="https://github.com/user-attachments/assets/40701ff2-f2f5-41ba-9663-49f9439df177" />
 * The logs button does nothing on this screen
 
