@@ -1,8 +1,8 @@
 Martin's notes on setting up
 
 ## Open the Laptop's firewall to UDP 5006 traffic
-* [Accept Inbound frames from CSI through Firewall]
-* Later: [Test for inbound UDP traffic]
+* [[Accept Inbound frames from CSI through Firewall]]
+* Later: [[Test for inbound UDP traffic]]
 
 
 ## Sensing Server running in Docker
@@ -21,7 +21,7 @@ Martin's notes on setting up
 ## ESP32 -> Seed
 ESP32s send sensing info to seeds
 
-* [Flash the ESP32s]
+* [[Flash the ESP32s]]
 
 ## Laptop <-> Seed
 Seed (how is the sensing server supposed to get data?)
