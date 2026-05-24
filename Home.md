@@ -1,7 +1,7 @@
 Martin's notes on setting up
 
 ## Understand the Technical Spec
-[https://github.com/ruvnet/RuView/blob/be4efecbcd9a8f357df07dcc654f363fc774f8fb/plans/phase1-specification/technical-spec.md](Conceptial Outline)
+https://github.com/ruvnet/RuView/blob/be4efecbcd9a8f357df07dcc654f363fc774f8fb/plans/phase1-specification/technical-spec.md (Conceptual Outline)
 
 
 ## Open the Laptop's firewall to UDP 5006 traffic
