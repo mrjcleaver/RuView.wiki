@@ -1,6 +1,8 @@
 Martin's notes on setting up
 
 ## Open the Laptop's firewall to UDP 5006 traffic
+* [Accept Inbound frames from CSI through Firewall]
+* Later: [Test for inbound UDP traffic]
 
 
 ## Sensing Server running in Docker
